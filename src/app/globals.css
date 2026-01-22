@@ -84,6 +84,8 @@
   background: transparent;
 }
 
+
+
 ::-webkit-scrollbar-thumb {
   @apply bg-foreground/10 rounded-full hover:bg-foreground/20;
 }
