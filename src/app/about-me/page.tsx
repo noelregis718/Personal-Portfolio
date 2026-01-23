@@ -31,7 +31,6 @@ export default function AboutMe() {
                     <div className="flex gap-8 text-lg md:text-2xl font-normal text-white">
                         <a href="mailto:noel.regis04@gmail.com" className="hover:text-gray-300 transition-colors">Email</a>
                         <a href="https://linkedin.com/in/noelregis" target="_blank" className="hover:text-gray-300 transition-colors">LinkedIn</a>
-                        <a href="/resume.pdf" target="_blank" className="hover:text-gray-300 transition-colors">Resume</a>
                         <Link href="/#projects" className="hover:text-gray-300 transition-colors">Projects</Link>
                         <Link href="/about-me" className="hover:text-gray-300 transition-colors">About me</Link>
                     </div>

@@ -1,7 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
-import { ArrowUpRight, Code, Cpu, Globe, Cloud, Terminal, Lightbulb, Monitor, Palette, Server, Database, Box, GitBranch, Hexagon, Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { ArrowUpRight, Code, Cpu, Globe, Cloud, Terminal, Lightbulb, Monitor, Palette, Server, Database, Box, GitBranch, Hexagon, Github, Twitter, Linkedin, Mail, Braces, FileCode, Layers, Workflow, Zap, Lock, Network, Blocks, Container, Settings, Sparkles, Binary, FileJson, Package, Orbit, Rocket, Radio, Brain, Waypoints, FileCode2, Command } from "lucide-react";
 import { Footer } from "@/components/ui/footer";
 import Link from "next/link";
 import { useEffect, useState } from "react";
@@ -55,41 +55,72 @@ const EXPERIENCE = [
 
 const PROCESS = [
   {
-    title: "Research & Ideation",
-    step: "01",
-    description: "I start by understanding your brand, audience, and goals gathering insights and sparking ideas that will shape the foundation of the design.",
-    icon: Lightbulb,
-    color: "bg-[#f3ffe3]"
+    title: "Product Designer.",
+    description: "I create clean, user-focused interfaces that deliver smooth and engaging digital experiences.",
+    icon: Hexagon
   },
   {
-    title: "Concept Development",
-    step: "02",
-    description: "I start by understanding your brand, audience, and goals gathering insights and sparking ideas that will shape the foundation of the design.",
-    icon: Monitor,
-    color: "bg-[#fde4f9]"
+    title: "Brand Identity Design.",
+    description: "A cohesive brand identity crafted to reflect vision, values, and uniqueness.",
+    icon: Palette
   },
   {
-    title: "Prototyping & Testing",
-    step: "03",
-    description: "I start by understanding your brand, audience, and goals gathering insights and sparking ideas that will shape the foundation of the design.",
-    icon: Palette,
-    color: "bg-[#ffeeeb]"
+    title: "Web Development.",
+    description: "Building fast, responsive, and user-friendly websites for a seamless digital experience.",
+    icon: Code
+  },
+  {
+    title: "UI/UX Designer.",
+    description: "Designing intuitive and engaging digital experiences focused on real user needs.",
+    icon: Monitor
   }
 ];
 
 const TECH_STACK = [
-  { name: "JavaScript", icon: Code },
-  { name: "React", icon: Code },
+  // Frontend
+  { name: "JavaScript", icon: FileCode },
+  { name: "TypeScript", icon: Braces },
+  { name: "React", icon: Layers },
+  { name: "Angular", icon: Hexagon },
+  { name: "Tailwind CSS", icon: Palette },
+  { name: "Bootstrap", icon: Blocks },
+  { name: "HTML/CSS", icon: Code },
+
+  // Backend & APIs
   { name: "Node.js", icon: Server },
-  { name: "Python", icon: Code },
-  { name: "PostgreSQL", icon: Database },
+  { name: "Express", icon: Zap },
+  { name: "Python", icon: Binary },
+  { name: "FastAPI", icon: Workflow },
+  { name: "GraphQL", icon: Network },
+  { name: "RESTful APIs", icon: Globe },
+
+  // Databases
+  { name: "MongoDB", icon: Database },
+  { name: "PostgreSQL", icon: Container },
+  { name: "MySQL", icon: FileJson },
+
+  // Cloud & DevOps
   { name: "AWS", icon: Cloud },
   { name: "Docker", icon: Box },
+  { name: "Kubernetes", icon: Orbit },
+  { name: "Vercel", icon: Rocket },
+  { name: "Netlify", icon: Radio },
+
+  // AI/ML
+  { name: "OpenAI", icon: Brain },
+  { name: "LangChain", icon: Cpu },
+  { name: "Vector Search", icon: Waypoints },
+
+  // Tools & Version Control
   { name: "Git", icon: GitBranch },
-  { name: "Tailwind", icon: Palette },
-  { name: "MongoDB", icon: Database },
-  { name: "Express", icon: Server },
-  { name: "HTML/CSS", icon: Code }
+  { name: "GitHub", icon: Github },
+  { name: "Postman", icon: Package },
+  { name: "VSCode", icon: FileCode2 },
+  { name: "Linux", icon: Command },
+
+  // Programming Languages
+  { name: "Java", icon: Code },
+  { name: "C++", icon: Braces }
 ];
 
 
@@ -112,7 +143,6 @@ export default function Home() {
           <div className="flex gap-8 text-lg md:text-2xl font-normal text-white">
             <a href="mailto:noel.regis04@gmail.com" className="hover:text-gray-300 transition-colors">Email</a>
             <a href="https://linkedin.com/in/noelregis" target="_blank" className="hover:text-gray-300 transition-colors">LinkedIn</a>
-            <a href="/resume.pdf" target="_blank" className="hover:text-gray-300 transition-colors">Resume</a>
             <Link href="#projects" className="hover:text-gray-300 transition-colors">Projects</Link>
             <Link href="/about-me" className="hover:text-gray-300 transition-colors">About me</Link>
           </div>
@@ -145,9 +175,6 @@ export default function Home() {
             </a>
             <a href="https://linkedin.com/in/noelregis" target="_blank" className="px-6 py-3 bg-[#1c1c1e] text-white rounded-full font-medium text-sm hover:bg-[#2c2c2e] transition-colors">
               LinkedIn
-            </a>
-            <a href="/resume.pdf" target="_blank" className="px-6 py-3 bg-[#1c1c1e] text-white rounded-full font-medium text-sm hover:bg-[#2c2c2e] transition-colors">
-              Resume
             </a>
           </motion.div>
 
@@ -259,45 +286,71 @@ export default function Home() {
           </div>
         </section>
 
-        {/* Process Section */}
+        {/* Services Section - Grid Layout */}
         <section className="mb-32">
-          <motion.div
-            initial={{ opacity: 0, y: 20 }}
-            whileInView={{ opacity: 1, y: 0 }}
-            viewport={{ once: true }}
-            transition={{ duration: 0.8 }}
-            className="flex flex-col items-center text-center mb-16"
-          >
-            <h2 className="text-3xl md:text-5xl font-medium max-w-2xl leading-[1.1]">
-              My workflow is centered around being highly productive.
-            </h2>
-          </motion.div>
+          <div className="flex items-start justify-between mb-16">
+            {/* SERVICES Label */}
+            <motion.div
+              initial={{ opacity: 0, x: -20 }}
+              whileInView={{ opacity: 1, x: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="flex items-center gap-3"
+            >
+              <div className="w-3 h-3 rounded-full bg-[#ff6b6b]"></div>
+              <p className="text-white text-base md:text-lg font-medium tracking-wide uppercase">SERVICES</p>
+            </motion.div>
 
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-            {PROCESS.map((item, i) => (
-              <motion.div
-                key={i}
-                initial={{ opacity: 0, y: 20 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true }}
-                transition={{ duration: 0.5, delay: i * 0.1 }}
-                className={`${item.color} rounded-[24px] p-6 flex flex-col justify-between group border-2 border-[#1d1d1d] relative overflow-hidden`}
-              >
-                <div className="flex justify-between items-start mb-8">
-                  <div className="w-16 h-16 rounded-full border-2 border-[#1d1d1d] flex items-center justify-center text-[#1d1d1d] bg-white transition-all duration-300">
-                    <item.icon size={32} strokeWidth={1.5} />
-                  </div>
-                  <span className="text-xl font-medium text-[#1d1d1d]">{item.step}.</span>
-                </div>
+            {/* Main Heading - Aligned with Grid */}
+            <motion.div
+              initial={{ opacity: 0, y: 20 }}
+              whileInView={{ opacity: 1, y: 0 }}
+              viewport={{ once: true }}
+              transition={{ duration: 0.8 }}
+              className="flex-1 max-w-4xl ml-auto -mt-4"
+              style={{ maxWidth: '75%' }}
+            >
+              <h2 className="text-3xl md:text-4xl lg:text-5xl font-medium leading-tight">
+                Creative Solutions<br />That Work.
+              </h2>
+            </motion.div>
+          </div>
 
-                <div>
-                  <h3 className="text-xl md:text-2xl font-medium mb-4 leading-tight text-[#1d1d1d]">{item.title}</h3>
-                  <p className="text-[#1d1d1d] text-xl md:text-2xl leading-tight opacity-80">
-                    {item.description}
-                  </p>
-                </div>
-              </motion.div>
-            ))}
+          {/* Services Grid - Aligned with Heading */}
+          <div className="grid grid-cols-12 gap-8">
+            {/* Empty space on the left to align with heading */}
+            <div className="hidden md:block md:col-span-3"></div>
+
+            {/* 2x2 Grid on the right */}
+            <div className="col-span-12 md:col-span-9">
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-x-12 gap-y-12">
+                {PROCESS.map((item, i) => (
+                  <motion.div
+                    key={i}
+                    initial={{ opacity: 0, y: 20 }}
+                    whileInView={{ opacity: 1, y: 0 }}
+                    viewport={{ once: true }}
+                    transition={{ duration: 0.5, delay: i * 0.1 }}
+                    className="flex flex-col items-start gap-4"
+                  >
+                    {/* Icon */}
+                    <div className="w-16 h-16 flex items-center justify-center">
+                      <item.icon size={48} strokeWidth={1.5} className="text-white" />
+                    </div>
+
+                    {/* Title */}
+                    <h3 className="text-xl md:text-2xl font-medium text-white leading-tight">
+                      {item.title}
+                    </h3>
+
+                    {/* Description */}
+                    <p className="text-white/70 text-sm md:text-base leading-relaxed">
+                      {item.description}
+                    </p>
+                  </motion.div>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
 
@@ -320,9 +373,10 @@ export default function Home() {
               className="flex gap-12 w-max"
               animate={{ x: "-50%" }}
               transition={{
-                duration: 20,
+                duration: 150,
                 ease: "linear",
-                repeat: Infinity
+                repeat: Infinity,
+                repeatType: "loop"
               }}
             >
               {[...TECH_STACK, ...TECH_STACK].map((tech, i) => (
@@ -348,7 +402,7 @@ export default function Home() {
             },
             {
               icon: <Linkedin className="h-5 w-5" />,
-              href: "https://linkedin.com/in/noel-regis",
+              href: "https://www.linkedin.com/in/noel-regis-aa07081b1/",
               label: "LinkedIn",
             },
             {
@@ -362,13 +416,9 @@ export default function Home() {
             { href: "#projects", label: "Projects" },
             { href: "/about-me", label: "About Me" },
           ]}
-          legalLinks={[
-            { href: "/privacy", label: "Privacy" },
-            { href: "/terms", label: "Terms" },
-          ]}
+          legalLinks={[]}
           copyright={{
             text: "© 2026 Noel Regis",
-            license: "All rights reserved",
           }}
         />
 

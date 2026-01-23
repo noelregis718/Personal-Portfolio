@@ -89,3 +89,13 @@
 ::-webkit-scrollbar-thumb {
   @apply bg-foreground/10 rounded-full hover:bg-foreground/20;
 }
+
+@keyframes marquee {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
