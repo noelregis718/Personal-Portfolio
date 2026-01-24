@@ -60,9 +60,9 @@ const PROCESS = [
     icon: Hexagon
   },
   {
-    title: "Brand Identity Design.",
-    description: "A cohesive brand identity crafted to reflect vision, values, and uniqueness.",
-    icon: Palette
+    title: "Platform Engineer.",
+    description: "Building scalable cloud infrastructure and optimizing platform systems for seamless deployment.",
+    icon: Server
   },
   {
     title: "Web Development.",
