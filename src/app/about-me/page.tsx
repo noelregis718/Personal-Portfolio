@@ -50,15 +50,20 @@ export default function AboutMe() {
                         >
                             <h1 className="text-2xl md:text-4xl font-medium tracking-tight">About me</h1>
 
-                            <div className="flex gap-4 text-2xl">
-                                <span>🇷🇺</span>
-                                <span>🇺🇸</span>
+                            <div className="flex gap-4">
+                                <Image
+                                    src="/indian-flag.png"
+                                    alt="Indian Flag"
+                                    width={42}
+                                    height={36}
+                                    className="rounded shadow-lg"
+                                />
                             </div>
 
                             <div className="flex flex-col gap-6 text-xl md:text-2xl leading-[1.2] font-normal">
                                 <p>
                                     <span className="text-[#999999]">
-                                        {["Product", "designer", "with", "a", "background", "in", "engineering.", "Grew", "up", "in", "St.", "Petersburg", "building", "websites", "and\u00A0eventually", "moved", "into", "iOS", "development", "before", "finding", "lane", "in\u00A0product", "design.", "Received", "EB-1", "talent", "visa", "in", "2024."].map((word, i) => (
+                                        {["AI", "Solutions", "Architect", "with", "a", "background", "in", "engineering.", "Grew", "up", "in", "India", "building", "websites", "and\u00A0eventually", "moved", "into", "platform", "engineering", "before", "finding", "my", "lane", "in\u00A0AI", "and", "intelligent", "systems."].map((word, i) => (
                                             <span key={i}>
                                                 <span style={{ display: "inline-block", willChange: "transform" }}>{word}</span>
                                                 {" "}
@@ -68,7 +73,7 @@ export default function AboutMe() {
                                 </p>
                                 <p>
                                     <span className="text-[#999999]">
-                                        {["I", "love", "pushing", "boundaries", "by", "exploring", "new", "things,", "whether", "it\u00A0is\u00A0motion", "design", "or\u00A0vibe-coding."].map((word, i) => (
+                                        {["I", "love", "pushing", "boundaries", "by", "exploring", "new", "technologies,", "whether", "it\u00A0is\u00A0machine", "learning", "or\u00A0building", "scalable", "cloud", "systems."].map((word, i) => (
                                             <span key={i}>
                                                 <span style={{ display: "inline-block", willChange: "transform" }}>{word}</span>
                                                 {" "}
@@ -95,7 +100,7 @@ export default function AboutMe() {
                         <div className="flex flex-col gap-6 max-w-xl">
                             <h2 className="text-2xl md:text-3xl font-medium">Fun</h2>
                             <div className="text-lg md:text-xl text-gray-400 leading-relaxed">
-                                I love exploring the world through hiking and trying out new recipes in the kitchen. I also have a passion for extreme sports like parachuting and rope jumping. I’m currently at a 20-country milestone and always planning the next adventure.
+                                I love exploring the world through hiking and trying out new recipes in the kitchen. I'm passionate about football and enjoy playing online FIFA competitions. I also have a passion for extreme sports like parachuting and rope jumping.
                             </div>
                         </div>
                     </motion.div>

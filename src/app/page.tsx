@@ -55,9 +55,9 @@ const EXPERIENCE = [
 
 const PROCESS = [
   {
-    title: "Product Designer.",
-    description: "I create clean, user-focused interfaces that deliver smooth and engaging digital experiences.",
-    icon: Hexagon
+    title: "AI Engineer.",
+    description: "Building intelligent systems with machine learning, LLMs, and AI-driven solutions for real-world problems.",
+    icon: Cpu
   },
   {
     title: "Platform Engineer.",
@@ -159,7 +159,7 @@ export default function Home() {
             transition={{ duration: 0.8 }}
             className="text-2xl md:text-4xl font-normal leading-[1.1] tracking-tight max-w-4xl"
           >
-            I&apos;m Noel, a product designer <br className="hidden md:block" />
+            I&apos;m Noel, an AI Solutions Architect <br className="hidden md:block" />
             based in India, crafting thoughtful <br className="hidden md:block" />
             and creative solutions from 0 to 1.
           </motion.h1>

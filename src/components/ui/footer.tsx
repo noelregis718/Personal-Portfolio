@@ -39,7 +39,6 @@ export function Footer({
                         className="flex items-center gap-x-2"
                         aria-label={brandName}
                     >
-                        {logo}
                         <span className="font-bold text-xl">{brandName}</span>
                     </a>
                     <ul className="flex list-none mt-6 md:mt-0 space-x-3">
